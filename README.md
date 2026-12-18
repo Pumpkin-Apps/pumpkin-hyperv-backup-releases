@@ -8,11 +8,11 @@ Signed installers of Pumpkin Hyper-V Backup by Pumpkin LLC.
 
 Permanent link (always the newest version): https://github.com/Pumpkin-Apps/pumpkin-hyperv-backup-releases/releases/latest/download/PumpkinHyperVBackup-Setup.exe
 
-Current version: **1.1.1** (published 2026-12-14 16:50:23 UTC). Older versions and release notes: [Releases](https://github.com/Pumpkin-Apps/pumpkin-hyperv-backup-releases/releases).
+Current version: **1.2.0** (published 2026-12-18 16:55:58 UTC). Older versions and release notes: [Releases](https://github.com/Pumpkin-Apps/pumpkin-hyperv-backup-releases/releases).
 
 ## Installing and updating
 
-Run the downloaded setup on the Windows server and follow the guide. Installed copies look here once a day
+Run the downloaded setup on the Windows computer and follow the guide. Installed copies look here once a day
 and update themselves when a new version is published (Settings > Updates in the app; it can be set to ask
 first). An update is installed only if it is newer, its checksum matches and it is signed by Pumpkin LLC.
 
