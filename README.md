@@ -1,23 +1,12 @@
-# Pumpkin Hyper-V Backup - downloads
+# Pumpkin Hyper-V Backup - replaced by Pumpkin Windows Backup
 
-Signed installers of Pumpkin Hyper-V Backup by Pumpkin LLC.
+Pumpkin Hyper-V Backup and Pumpkin Windows Backup are one program now: **Pumpkin Windows Backup**. It backs up Hyper-V virtual
+machines, files and whole computers.
 
-## Download
+**[Download Pumpkin Windows Backup](https://github.com/Pumpkin-Apps/pumpkin-windows-backup-releases/releases/latest/download/PumpkinWindowsBackup-Setup.exe)**
 
-**[Download the latest version](https://github.com/Pumpkin-Apps/pumpkin-hyperv-backup-releases/releases/latest/download/PumpkinHyperVBackup-Setup.exe)**
+Installed copies of Pumpkin Hyper-V Backup update themselves from this feed one last time, to Pumpkin Windows Backup 1.4.0: it
+takes over their settings, passwords, schedules and history and replaces them. New releases appear only in
+https://github.com/Pumpkin-Apps/pumpkin-windows-backup-releases.
 
-Permanent link (always the newest version): https://github.com/Pumpkin-Apps/pumpkin-hyperv-backup-releases/releases/latest/download/PumpkinHyperVBackup-Setup.exe
-
-Current version: **1.3.1** (published 2026-12-20 10:52:21 UTC). Older versions and release notes: [Releases](https://github.com/Pumpkin-Apps/pumpkin-hyperv-backup-releases/releases).
-
-## Installing and updating
-
-Run the downloaded setup on the Windows computer and follow the guide. Installed copies look here once a day
-and update themselves when a new version is published (Settings > Updates in the app; it can be set to ask
-first). An update is installed only if it is newer, its checksum matches and it is signed by Pumpkin LLC.
-
-## For maintainers
-
-Releases are made by release.ps1 in the source repository. Every release must keep its three files:
-PumpkinHyperVBackup-Setup-<version>.exe, PumpkinHyperVBackup-Setup.exe (the same file under a fixed name) and latest.json
-(read by installed copies). Do not edit or delete published releases.
+Releases here are made by release.ps1 in the source repository. Do not edit or delete published releases.
