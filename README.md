@@ -5,7 +5,7 @@ machines, files and whole computers.
 
 **[Download Pumpkin Windows Backup](https://github.com/Pumpkin-Apps/pumpkin-windows-backup-releases/releases/latest/download/PumpkinWindowsBackup-Setup.exe)**
 
-Installed copies of Pumpkin Hyper-V Backup update themselves from this feed one last time, to Pumpkin Windows Backup 1.4.0: it
+Installed copies of Pumpkin Hyper-V Backup update themselves from this feed one last time, to Pumpkin Windows Backup 1.4.3: it
 takes over their settings, passwords, schedules and history and replaces them. New releases appear only in
 https://github.com/Pumpkin-Apps/pumpkin-windows-backup-releases.
 
